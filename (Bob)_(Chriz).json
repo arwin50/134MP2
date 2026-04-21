@@ -1,0 +1,15 @@
+{
+  "aad": "Qm9iLT5DaHJpeg==",
+  "aead": "AES-256-GCM",
+  "ciphertext": "B50Bm8tGqhhdzjYOM6xDdMR9ppc=",
+  "from": "Bob",
+  "kdf": null,
+  "key_wrap": "RSA-OAEP-SHA256",
+  "nonce": "DJbCnWES5Q/LWy+C",
+  "scheme": "encrypt-then-sign",
+  "sig": "RSA-PSS-SHA256",
+  "signature": "VN0wsO3idYkNuXUQmPUeP5EccIXg2M4POKSAZLboersXS5tKp5vnFFnJYJ0WXGbco43APy60d5EJD+uBGRbxRacGQneKu0oNvFOMzy5YbXylMVEjLAcM7fZ1kzOWRZlWRUUkJWFnckmgd5/asVAdi+OsUqmdkPFy+DPBJO0iPQCSdJpInQBh83ALd/cLjh7kR1HqklfvfIzTcsxVzYmHejES0wyJLm5ZfRj73cTFC2BXYMYM10U3EbFs/Kz5FdhsJ4aT+7zy50tSVXiERJyFkYxkD/MOl3VgdrWKmENa0NO7R+oIcoCcfwIJpWhPtWUqjIM32f/BqGogTo4VLOYJgA==",
+  "to": "Chriz",
+  "v": 1,
+  "wrapped_key": "NDvlQsvNxhHUs97GzEzj+t7amNxWvNu83RwEcINK88xBBZVUcaYvuzR6MEQE5xXO4+mgRbKqZKs8pYopK7dTogf5C47vy35OkCr0WF4/P0QFAGlwOkiSX+TJvCNoAJJ8hALS36hhbKP9IfBWlGOojfDLu4DvvFgmpOPTg1NtRXw+zfGfP5vvbNFqSGJkiLIE21anFkRmfRzugi78VJPjFTbFVqLCf7nRWehAoswf/nqHFPqFREEG8wi4ZKA6fIPJf58l3ClTNa18YKOPV8IEvhM4J3Dn1a7cES4a/iF5iIHgpAfA/aPlMF0vrbjpI546k0Y3Vatk6MxVLisqBy5y3w=="
+}

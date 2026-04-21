@@ -1,0 +1,15 @@
+{
+  "aad": "Q2hyaXotPlJpenph",
+  "aead": "AES-256-GCM",
+  "ciphertext": "T0h70N7r1rUqHfWkvz7+p1qc296M",
+  "from": "Chriz",
+  "kdf": null,
+  "key_wrap": "RSA-OAEP-SHA256",
+  "nonce": "LTsqKfZaeCN6FscS",
+  "scheme": "encrypt-then-sign",
+  "sig": "RSA-PSS-SHA256",
+  "signature": "UBwhsLjmHfdc1b3q3uYainaRgZloabUxFm2CveB5GsipWBUJ1ziNG0eVXhJtPlL6sliPo7yobudUhKFXVXTpMeKYOghrA3s8PHAbSRbW6dh7MuAZwAUtJOqHbbqREm8GzgUid/ekAwok1jiwJ0h1stXayz7863h4ByjAFnRWc0FNLRSKUIDx6XL4aDfV+5+vuBKDQXv/MJXMWAmxAVTG/Fd21kBV8lzwaHTMn3Vks63Yk7cH2BhK5MR5g3O54e2ZpAPvfJASXRMmeH2yUHQJnXP7fHXsCP0Q/+AuZDq+MqJYz6nByKLK59MarTIN14u1jQKIweM7pxHaLFO8bpEjTA==",
+  "to": "Rizza",
+  "v": 1,
+  "wrapped_key": "tcKPZHhcW9A1TDFHJMxuZgSQgDdL52enE0CCSZpruYlR8IgHfzEW7AK+eHb1j1HJAlBYHCCQrRfLDgUtep4nIRnv3wS9U4ZNShCj7EEhVe/KAzo2Qeiemyy8qqnIja0h5DaMJCUEJ/O/isZ3CetuQ4mijhgGWMOFytNZwHUfBLYOY/stfx//Octpgt0sa5/i2Y4sTrwLeWF9d+o7VRL6WPlua17U+a3qjLioL96/nLGw+vzfRHv7S/ocCKRie0SyCzKzOy4Dw12BDoMPtT5dmwvL58HtsOnY/yZkMxipGTy5LlscOQVudcrec48bYej5HjtZyWj4nu7FeAlTc8vuyw=="
+}
