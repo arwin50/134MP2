@@ -390,12 +390,6 @@ class App(tk.Tk):
         except Exception as e:
             self._set_text_readonly(self.dec_sender_pub, f"(unable to load)\n{e}")
 
-        f = filedialog.askopenfilename(
-            title="Open bundle JSON",
-            filetypes=[("JSON files", "*.json"), ("All files", "*.*")],
-        )
-        if f:
-            self.dec_in_file.set(f)
 
     def _open_storage_folder(self) -> None:
         try:

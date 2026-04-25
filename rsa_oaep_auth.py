@@ -1,7 +1,6 @@
 import argparse
 import base64
 import json
-import os
 import secrets
 import sys
 from dataclasses import dataclass
